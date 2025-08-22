@@ -1,0 +1,78 @@
+@font-face {
+    font-family: 'roboto';
+    src: url('../fonts/Roboto-ExtraBold.ttf');
+    font-weight: 800;
+}
+@font-face {
+    font-family: 'roboto';
+    src: url('../fonts/Roboto-Bold.ttf');
+    font-weight: 700;
+}
+@font-face {
+    font-family: 'roboto';
+    src: url('../fonts/Roboto-SemiBold.ttf');
+    font-weight: 600;
+}
+@font-face {
+    font-family: 'roboto';
+    src: url('../fonts/Roboto-Medium.ttf');
+    font-weight: 500;
+}
+@font-face {
+    font-family: 'roboto';
+    src: url('../fonts/Roboto-Regular.ttf');
+    font-weight: 400;
+}
+
+/* ROBOTO END */
+
+
+/* ================= */
+
+
+/* OPENSANS STARTS */
+
+
+@font-face {
+    font-family: 'sans';
+    src: url('../fonts/OpenSans-ExtraBold.ttf');
+    font-weight: 800;
+}
+
+@font-face {
+    font-family: 'sans';
+    src: url('../fonts/OpenSans-Bold.ttf');
+    font-weight: 700;
+}
+
+@font-face {
+    font-family: 'sans';
+    src: url('../fonts/OpenSans-SemiBold.ttf');
+    font-weight: 600;
+}
+
+@font-face {
+    font-family: 'sans';
+    src: url('../fonts/OpenSans-Medium.ttf');
+    font-weight: 500;
+}
+
+@font-face {
+    font-family: 'sans';
+    src: url('../fonts/OpenSans-Regular.ttf');
+    font-weight: 400;
+}
+
+/* OPENSANS END */
+
+/* =========== */
+
+/* yellowtail starts */
+
+@font-face {
+    font-family: 'yellow';
+    src: url('../fonts/Yellowtail-Regular.ttf');
+    font-weight: 400;
+}
+
+/* yellowtail end */
